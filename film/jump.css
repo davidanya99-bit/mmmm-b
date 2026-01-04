@@ -1,0 +1,29 @@
+body{
+ background:#f9dedc ;
+}
+.food{ 
+    gap: 20px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+     padding-left: 30%;
+     margin: 30px;
+     
+    
+}
+.food :hover{
+    width: auto;
+    background: #f9dedc;
+ transition: 1.5S;
+
+}
+.cat{
+    gap: 50PX;
+}
+.house{
+    padding: 50px;
+    margin: 30px;
+}
+ 
+    
+
